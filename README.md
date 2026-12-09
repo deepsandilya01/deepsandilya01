@@ -104,3 +104,4 @@ root@deep:~# cat security_stack.txt
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
+
